@@ -34,6 +34,15 @@ Small visual pieces for BI dashboards (Preset / Superset Markdown tiles): thin d
 
 Superset sanitises Markdown like GitHub does, so `style` attributes are removed and images must come from an `https` link. `width` and `height` on `<img>` are kept.
 
+## Shades of #23646E (for picking)
+
+- **A** `#1B4F57`: darker (`dividers/divider-1b4f57.png`)
+- **B** `#23646E`: current pick (`dividers/divider-23646e.png`)
+- **C** `#2B7682`: a bit lighter (`dividers/divider-2b7682.png`)
+- **D** `#1F5F75`: a bit bluer (`dividers/divider-1f5f75.png`)
+- **E** `#2A6A62`: a bit greener (`dividers/divider-2a6a62.png`)
+- **F** `#3D6E75`: softer, greyer (`dividers/divider-3d6e75.png`)
+
 ## Palette
 
 | Name | Hex | Use |
