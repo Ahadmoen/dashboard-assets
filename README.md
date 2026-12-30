@@ -6,7 +6,8 @@ Small visual pieces for BI dashboards (Preset / Superset Markdown tiles): thin d
 
 | File | Look |
 |---|---|
-| `dividers/divider-1d7182.png` | solid teal blue `#1D7182` (**main divider**) |
+| `dividers/divider-136885.png` | solid deep teal blue `#136885` (**main divider**) |
+| `dividers/divider-1d7182.png` | solid teal blue `#1D7182` |
 | `dividers/divider-177477.png` | solid dark teal `#177477` |
 | `dividers/divider-087478.png` | solid dark teal `#087478` |
 | `dividers/divider-teal-dark-fade.png` | `#087478` → `#177477` → light teal |
@@ -18,12 +19,12 @@ Small visual pieces for BI dashboards (Preset / Superset Markdown tiles): thin d
 | `dividers/divider-blue.png` | solid blue |
 | `dividers/divider-zinc.png` | solid light zinc |
 
-![divider](dividers/divider-1d7182.png)
+![divider](dividers/divider-136885.png)
 
 ### Use it in a Markdown tile
 
 ```html
-<img src="https://raw.githubusercontent.com/Ahadmoen/dashboard-assets/main/dividers/divider-1d7182.png" width="100%" height="3">
+<img src="https://raw.githubusercontent.com/Ahadmoen/dashboard-assets/main/dividers/divider-136885.png" width="100%" height="3">
 ```
 
 - `width="100%"`: full width of the tile. Make the tile span the whole row.
@@ -36,7 +37,8 @@ Superset sanitises Markdown like GitHub does, so `style` attributes are removed 
 
 | Name | Hex | Use |
 |---|---|---|
-| Teal blue | `#1D7182` | dividers (main) |
+| Deep teal blue | `#136885` | dividers (main) |
+| Teal blue | `#1D7182` | dividers |
 | Dark teal | `#177477` | dividers |
 | Dark teal 2 | `#087478` | dividers, accents |
 | Chart teal | `#007A87` | Preset's default first series (Big Number trendlines) |
