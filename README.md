@@ -1,22 +1,25 @@
 # dashboard-assets
 
-Small visual pieces for BI dashboards (Preset / Superset Markdown tiles): thin dividers in one zinc + blue palette, so every dashboard looks like part of the same set.
+Small visual pieces for BI dashboards (Preset / Superset Markdown tiles): thin dividers that match the Preset look (teal charts, green accents), plus a zinc + blue set, so every dashboard looks like part of the same set.
 
 ## Dividers
 
 | File | Look |
 |---|---|
-| `dividers/divider-blue-zinc.png` | blue → light blue → zinc (main divider) |
+| `dividers/divider-teal-green.png` | chart teal → Preset green → light teal (**main divider**, matches Preset's default charts) |
+| `dividers/divider-teal-fade.png` | chart teal fading to white |
+| `dividers/divider-teal.png` | solid chart teal |
+| `dividers/divider-blue-zinc.png` | blue → light blue → zinc |
 | `dividers/divider-blue-fade.png` | blue fading to white |
 | `dividers/divider-blue.png` | solid blue |
 | `dividers/divider-zinc.png` | solid light zinc |
 
-![divider](dividers/divider-blue-zinc.png)
+![divider](dividers/divider-teal-green.png)
 
 ### Use it in a Markdown tile
 
 ```html
-<img src="https://raw.githubusercontent.com/Ahadmoen/dashboard-assets/main/dividers/divider-blue-zinc.png" width="100%" height="3">
+<img src="https://raw.githubusercontent.com/Ahadmoen/dashboard-assets/main/dividers/divider-teal-green.png" width="100%" height="3">
 ```
 
 - `width="100%"`: full width of the tile. Make the tile span the whole row.
@@ -29,6 +32,9 @@ Superset sanitises Markdown like GitHub does, so `style` attributes are removed 
 
 | Name | Hex | Use |
 |---|---|---|
+| Chart teal | `#007A87` | Preset's default first series (Big Number trendlines) |
+| Preset green | `#1D997A` | buttons, active tab |
+| Light teal | `#CFE6E8` | area fill end, soft lines |
 | Blue 600 | `#2563EB` | main series, accents |
 | Blue 400 | `#60A5FA` | second series |
 | Zinc 900 | `#18181B` | text |
